@@ -8,3 +8,5 @@ obj/
 *.bak
 *.tmp
 packages/
+key
+key.pub
